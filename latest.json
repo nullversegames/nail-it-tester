@@ -1,0 +1,14 @@
+{
+ "protocol": 1,
+ "ended": false,
+ "version": "8.4",
+ "build": 1,
+ "engine": {
+  "version": "4.7.2.stable"
+ },
+ "pck": {
+  "url": "https://raw.githubusercontent.com/nullversegames/nail-it-tester/files/game-1.zip",
+  "size": 38179980,
+  "sha256": "7f74603ee152820a37dc9e8c3443296adc427b29f8fbbe663d097863eee6c4e4"
+ }
+}
