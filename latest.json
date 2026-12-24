@@ -4,7 +4,10 @@
  "version": "8.4",
  "build": 1,
  "engine": {
-  "version": "4.7.2.stable"
+  "version": "4.7.2.stable-win64",
+  "url": "https://raw.githubusercontent.com/nullversegames/nail-it-tester/files/engine-4.7.2.stable-win64.zip",
+  "size": 38068856,
+  "sha256": "e17c4e8859893989882c5a85e3417f0ec4bcbe6252fcb18477609b93c84a92f5"
  },
  "pck": {
   "url": "https://raw.githubusercontent.com/nullversegames/nail-it-tester/files/game-1.zip",
