@@ -1,8 +1,8 @@
 {
  "protocol": 1,
  "ended": false,
- "version": "10.6",
- "build": 10,
+ "version": "11.0",
+ "build": 11,
  "engine": {
   "version": "4.7.2.stable-win64",
   "url": "https://raw.githubusercontent.com/nullversegames/nail-it-tester/files/engine-4.7.2.stable-win64.zip",
@@ -10,8 +10,8 @@
   "sha256": "e17c4e8859893989882c5a85e3417f0ec4bcbe6252fcb18477609b93c84a92f5"
  },
  "pck": {
-  "url": "https://raw.githubusercontent.com/nullversegames/nail-it-tester/files/game-10.zip",
-  "size": 38250559,
-  "sha256": "3c795523159746003588134b5259f9c4c93310dacd63b8cf03516b001d5f5933"
+  "url": "https://raw.githubusercontent.com/nullversegames/nail-it-tester/files/game-11.zip",
+  "size": 47850789,
+  "sha256": "145b0a4d9191e56a8389faf0a0b182ffe4ff9c3dd69d27375658657223ec9f93"
  }
 }
