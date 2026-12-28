@@ -1,17 +1,7 @@
 {
  "protocol": 1,
- "ended": false,
- "version": "14.3",
- "build": 35,
- "engine": {
-  "version": "4.7.1.stable-win64",
-  "url": "https://raw.githubusercontent.com/nullversegames/nail-it-tester/files/engine-4.7.1.stable-win64.zip",
-  "size": 38043883,
-  "sha256": "1e1ce403cbe06dd6315bcf5405ebfc9583301d6cc5af0eabe1df01a653007091"
- },
- "pck": {
-  "url": "https://raw.githubusercontent.com/nullversegames/nail-it-tester/files/game-35.zip",
-  "size": 67868724,
-  "sha256": "d51efd1c9dbafe9110c5dfe03638a9b6358317832c5bd3a9204f390b43799201"
- }
+ "ended": true,
+ "message_ko": "지금은 새 버전을 준비하고 있어요. 다시 열리면 이 파일을 그대로 켜 주세요.",
+ "message_en": "A new version is on the way. Start this same file again once testing reopens.",
+ "link": ""
 }
